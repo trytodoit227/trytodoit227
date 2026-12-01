@@ -17,6 +17,8 @@ Current research interests include: Causal inference with LLMs, AI for healthcar
 My research interest is causal inference, LLM, and graph learning.
 
 # Publications
+- **Huaming Du**, Kaijun Jin; Yijie Huang; Cancan Feng; Yu Zhao; Gang Kou; Guisong Liu; Carl Yang. 
+  Multilingual Causal Reasoning for Medical Question Answering, **TKDE**, 2026.
 - **Huaming Du**, Cancan Feng; Qing Yang; Gang Kou; Yu Zhao; Guisong Liu; Carl Yang. 
   Identifying Evidence Subgraphs for Financial Risk Detection via Graph Counterfactual and Factual Reasoning, **WSDM**, 2026.
 - **Huaming Du**, Yaling Liu; Cancan Feng; Guisong Liu; Carl Yang; Gang Kou. 
