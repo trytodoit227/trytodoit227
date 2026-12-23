@@ -21,13 +21,13 @@ I pursued doctoral studies in Management of Big Data at **Southwestern Universit
 
 ## News
 
-- **[ICLR 2027]** One paper on the specialization of PPG foundation models for wearable signals.
-- **[2026]** One paper on multilingual causal reasoning for medical question answering in **IEEE TKDE**.
-- **[2026]** One paper on explainable financial risk detection at **WSDM 2026**.
-- **[2026]** One paper on the causal theory of open-set domain adaptation in **IEEE TNNLS**.
-- **[2026]** One paper on traceable latent variable discovery via multi-agent collaboration at **The Web Conference 2026**.
-- **[2026]** One survey on enterprise financial risk analysis from the perspective of big data and LLMs at **PAKDD 2026**.
-- **[2025]** Papers on causal discovery and explainable text classification with LLMs at **KDD 2025** and **Findings of EMNLP 2025**, respectively.
+- **[2026.12]** One paper was accepted by **ICLR 2027**.
+- **[2026.11]** One paper was accepted by **IEEE TKDE**.
+- **[2026.11]** One paper was accepted by **WSDM 2026**.
+- **[2026.9]** One papaer was accepted by **IEEE TNNLS**.
+- **[2025.12]** One papaer was accepted by **WWW 2026**.
+- **[2025.12]** One papaer was accepted by **PAKDD 2026**.
+- **[2025.5]** One papaer was accepted by **KDD 2025**.
 
 ## Selected Publications
 
