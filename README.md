@@ -4,7 +4,7 @@ Researcher in Causal Machine Learning, Large Language Models, and AI for Healthc
 
 [Email](mailto:dhmfcc@smail.swufe.edu.cn) · [GitHub](https://github.com/trytodoit227)
 
-[Biography](#biography) | [Research Interests](#research-interests) | [Selected Publications](#selected-publications) | [Research Projects](#research-projects)
+[Biography](#biography) | [Research Interests](#research-interests) | [News](#news) | [Selected Publications](#selected-publications) | [Research Projects](#research-projects)
 
 ## Biography
 
@@ -19,12 +19,15 @@ I pursued doctoral studies in Management of Big Data at **Southwestern Universit
 - **AI for Healthcare:** medical question answering, physiological signal modeling, and wearable foundation models.
 - **Graph Learning and FinTech:** graph representation learning, financial risk analysis, and interpretable financial decision-making.
 
-## Education
+## News
 
-| Period | Institution | Program |
-| --- | --- | --- |
-| 2020–2024 | Southwestern University of Finance and Economics, Chengdu, China | Doctoral studies in Management of Big Data; Advisor: Prof. Gang Kou |
-| 2015–2018 | China University of Petroleum, Beijing, China | Master's studies in Oil-Gas Field Development Engineering; Advisor: Prof. Zhengfu Ning |
+- **[ICLR 2027]** One paper on the specialization of PPG foundation models for wearable signals.
+- **[2026]** One paper on multilingual causal reasoning for medical question answering in **IEEE TKDE**.
+- **[2026]** One paper on explainable financial risk detection at **WSDM 2026**.
+- **[2026]** One paper on the causal theory of open-set domain adaptation in **IEEE TNNLS**.
+- **[2026]** One paper on traceable latent variable discovery via multi-agent collaboration at **The Web Conference 2026**.
+- **[2026]** One survey on enterprise financial risk analysis from the perspective of big data and LLMs at **PAKDD 2026**.
+- **[2025]** Papers on causal discovery and explainable text classification with LLMs at **KDD 2025** and **Findings of EMNLP 2025**, respectively.
 
 ## Selected Publications
 
