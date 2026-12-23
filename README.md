@@ -1,5 +1,7 @@
 # Huaming Du
 
+<img src="https://github.com/trytodoit227/trytodoit227/blob/master/pig.jpg?raw=true" alt="Huaming Du" width="160" align="right" />
+
 Researcher in Causal Machine Learning, Large Language Models, and AI for Healthcare
 
 [Email](mailto:dhmfcc@smail.swufe.edu.cn) · [GitHub](https://github.com/trytodoit227)
