@@ -1,6 +1,6 @@
 # Huaming Du
 
-<img src="https://github.com/trytodoit227/trytodoit227/blob/master/pig.jpg?raw=true" alt="Huaming Du" width="160" align="right" />
+<img src="https://github.com/trytodoit227/trytodoit227/blob/master/pig.jpg?raw=true" alt="Huaming Du" width="180" align="right" />
 
 Researcher in Causal Machine Learning, Large Language Models, and AI for Healthcare
 
@@ -41,7 +41,7 @@ I pursued doctoral studies in Management of Big Data at **Southwestern Universit
 
 ### 2026
 
-- **Multilingual Causal Reasoning for Medical Question Answering**  
+- **[Multilingual Causal Reasoning for Medical Question Answering](https://ieeexplore.ieee.org/abstract/document/11840111)**  
   **Huaming Du**, Kaijun Jin, Yijie Huang, Cancan Feng, Yu Zhao, Gang Kou, Guisong Liu, Carl Yang.  
   *IEEE Transactions on Knowledge and Data Engineering (TKDE)*, 2026.
 
@@ -115,4 +115,4 @@ I pursued doctoral studies in Management of Big Data at **Southwestern Universit
 
 ## Contact
 
-Email: [dhmfcc@smail.swufe.edu.cn](mailto:dhmfcc@smail.swufe.edu.cn)
+Email: [dhmfcc@smail.swufe.edu.cn](mailto:dhmfcc@swufe.edu.cn)
